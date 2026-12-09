@@ -1,5 +1,5 @@
 module.exports = {
   testEnvironment: 'node',
-  testMatch: ['<rootDir>/tests/**/*.jest.js'],
+  testMatch: ['<rootDir>/tests/**/*.test.js'],
   testPathIgnorePatterns: ['/node_modules/', '/wizgame-main/'],
 };
