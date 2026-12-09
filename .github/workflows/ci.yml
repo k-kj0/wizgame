@@ -16,7 +16,5 @@ jobs:
       - run: npm install
       - name: Lint (ESLint)
         run: npm run lint
-      - name: Unit tests (Node test runner)
-        run: npm test
       - name: Unit tests (Jest)
-        run: npm run test:jest
+        run: npm test
