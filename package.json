@@ -5,9 +5,8 @@
   "description": "Roblox AI Game Studio: one idea in, checked Roblox Lua scripts out, with a verdict from every bot",
   "scripts": {
     "dev": "vercel dev",
-    "test": "node --test tests/validate.test.js tests/security.test.js",
+    "test": "jest",
     "bench": "node scripts/benchmark.js",
-    "test:jest": "jest",
     "lint": "eslint ."
   },
   "engines": {
