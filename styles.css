@@ -82,3 +82,12 @@ aside .card{position:sticky;top:64px}.step{display:flex;gap:8px;align-items:cent
 .dot.ok{background:var(--gr)}.dot.warn{background:var(--am)}.dot.bad{background:var(--rd)}.dot.info{background:var(--bl)}
 .walk ol{margin-left:1.2rem;color:var(--t2);font-size:.84rem;line-height:1.7}
 .walk .act{margin-top:8px}
+/* clean theme */
+:root{--bg:#f7f7f8;--b2:#fff;--b3:#f4f4f5;--bd:#e4e4e7;--bd2:#d4d4d8;--tx:#18181b;--t2:#52525b;--t3:#71717a;--ac:#2563eb;--gr:#15803d;--am:#b45309;--rd:#b91c1c;--bl:#1d4ed8;--f:system-ui,-apple-system,'Segoe UI',sans-serif}
+.px{display:none}
+.card,.stg{border-radius:8px}
+.btn,input,textarea,.gt{border-radius:6px}
+.btn.gr{color:#fff}
+.fs{background:#fff!important;border:1px solid var(--bd);color:var(--tx);border-radius:6px}
+.fs.run,.fs.done{border-color:var(--ac)}
+.sh{background:var(--b2)!important;color:var(--tx);border-bottom:1px solid var(--bd)}
